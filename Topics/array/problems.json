@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-22T05:32:25.402Z",
+  "updatedAt": "2026-12-04T14:02:35.950Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1264,6 +1264,26 @@
           "path": "0739-daily-temperatures/0739-daily-temperatures.java",
           "sha": "149f913d51b85d722bcb4b0e3a28e436c2a3050d",
           "lastSyncedAt": "2026-11-04T08:17:40.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "746",
+      "title": "Min Cost Climbing Stairs",
+      "slug": "min-cost-climbing-stairs",
+      "problemName": "0746-min-cost-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+      "folderPath": "0746-min-cost-climbing-stairs/",
+      "readmePath": "0746-min-cost-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0746-min-cost-climbing-stairs.java",
+          "path": "0746-min-cost-climbing-stairs/0746-min-cost-climbing-stairs.java",
+          "sha": "d2986f41588aaeccce58176b94884dac5516898d",
+          "lastSyncedAt": "2026-12-04T14:02:35.950Z"
         }
       ]
     },
