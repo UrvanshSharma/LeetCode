@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 193 | 102 | 83 | 8 |
+| 194 | 102 | 84 | 8 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-11-09 | 1 |
 | 2026-11-22 | 7 |
 | 2026-11-23 | 1 |
-| 2026-12-04 | 1 |
+| 2026-12-04 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 78 | 40% |
+| Array | 79 | 41% |
 | Linked List | 34 | 18% |
 | Two Pointers | 33 | 17% |
 | Hash Table | 31 | 16% |
-| String | 28 | 15% |
+| String | 28 | 14% |
 | Math | 24 | 12% |
 | Binary Tree | 21 | 11% |
 | Depth-First Search | 21 | 11% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 3 |
-| [Array](Topics/array/) | 78 |
+| [Array](Topics/array/) | 79 |
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
@@ -72,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 13 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Theory](Topics/graph/) | 2 |
