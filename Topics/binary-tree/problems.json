@@ -5,7 +5,7 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-11-23T07:05:42.722Z",
+  "updatedAt": "2026-12-07T09:43:37.414Z",
   "problems": [
     {
       "frontendId": "94",
@@ -324,6 +324,26 @@
           "path": "0257-binary-tree-paths/0257-binary-tree-paths.java",
           "sha": "66219376123b4d80ca2d1ac585492e3703f003ca",
           "lastSyncedAt": "2026-11-04T08:19:31.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "337",
+      "title": "House Robber III",
+      "slug": "house-robber-iii",
+      "problemName": "0337-house-robber-iii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/house-robber-iii/",
+      "folderPath": "0337-house-robber-iii/",
+      "readmePath": "0337-house-robber-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0337-house-robber-iii.java",
+          "path": "0337-house-robber-iii/0337-house-robber-iii.java",
+          "sha": "b86d6abc653c9b102fba1765af7f9f3149d2af15",
+          "lastSyncedAt": "2026-12-07T09:43:37.414Z"
         }
       ]
     },
