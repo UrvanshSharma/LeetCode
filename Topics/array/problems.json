@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T14:44:08.923Z",
+  "updatedAt": "2026-12-07T09:24:08.211Z",
   "problems": [
     {
       "frontendId": "1",
@@ -871,7 +871,7 @@
           "filename": "0213-house-robber-ii.java",
           "path": "0213-house-robber-ii/0213-house-robber-ii.java",
           "sha": "8710bb34b8556a7b69b6bedc0df74350e1e2a101",
-          "lastSyncedAt": "2026-12-04T14:44:08.923Z"
+          "lastSyncedAt": "2026-12-07T09:24:08.211Z"
         }
       ]
     },
