@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 194 | 102 | 84 | 8 |
+| 195 | 102 | 85 | 8 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 86 |
+| 1 days | 6 days | 87 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-19 | 2 |
 | 2026-10-20 | 2 |
 | 2026-10-21 | 1 |
 | 2026-10-23 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-22 | 7 |
 | 2026-11-23 | 1 |
 | 2026-12-04 | 2 |
+| 2026-12-07 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 79 | 41% |
-| Linked List | 34 | 18% |
+| Linked List | 34 | 17% |
 | Two Pointers | 33 | 17% |
 | Hash Table | 31 | 16% |
 | String | 28 | 14% |
 | Math | 24 | 12% |
-| Binary Tree | 21 | 11% |
-| Depth-First Search | 21 | 11% |
-| Tree | 21 | 11% |
+| Binary Tree | 22 | 11% |
+| Depth-First Search | 22 | 11% |
+| Tree | 22 | 11% |
 | Database | 18 | 9% |
 
 ## Topics
@@ -54,7 +54,7 @@ Contains topicwise list of solved problems.
 | [Backtracking](Topics/backtracking/) | 13 |
 | [Binary Search](Topics/binary-search/) | 12 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 4 |
-| [Binary Tree](Topics/binary-tree/) | 21 |
+| [Binary Tree](Topics/binary-tree/) | 22 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 8 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
@@ -68,11 +68,12 @@ Contains topicwise list of solved problems.
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Data Stream](Topics/data-stream/) | 1 |
 | [Database](Topics/database/) | 18 |
-| [Depth-First Search](Topics/depth-first-search/) | 21 |
+| [Depth-First Search](Topics/depth-first-search/) | 22 |
 | [Design](Topics/design/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 8 |
 | [Doubly-Linked List](Topics/doubly-linked-list/) | 1 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 14 |
+| [DP on Trees](Topics/dp-on-trees/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 15 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 4 |
 | [Graph Theory](Topics/graph/) | 2 |
@@ -106,7 +107,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 28 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Tournament Sort](Topics/tournament-sort/) | 1 |
-| [Tree](Topics/tree/) | 21 |
+| [Tree](Topics/tree/) | 22 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 33 |
 | [Union-Find](Topics/union-find/) | 2 |
